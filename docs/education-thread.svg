@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 184">
+  <defs><filter id="tooth" x="-8%" y="-8%" width="116%" height="116%"><feTurbulence type="fractalNoise" baseFrequency=".15" numOctaves="3" seed="18" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3.2"/></filter></defs>
+  <g filter="url(#tooth)">
+    <path d="M81 14c-14 20-14 39-5 62 5 15 1 29-8 45-11 19-14 39-5 60-15-18-15-39-6-59 7-15 14-31 10-45-8-28-5-46 14-63Z" fill="#262a2c"/>
+    <path d="M71 53 50 35 21 30l21 9 24 22ZM74 75l19-21 13-3-16 11-16 22ZM68 105l-25-8-14-15 8 18 29 13ZM60 140l21-9 19-21-15 27-26 10Z" fill="#282828"/>
+    <path d="M20 31c-10-2-12-10-7-16 12-4 23 2 23 10-3 5-10 8-16 6Z" fill="#ac4636"/>
+    <path d="M77 20c3-12 15-17 23-12-2 10-16 16-23 12Z" fill="#d2a450"/>
+    <path d="M89 57c-8-5-3-14 7-16 10 3 10 10 3 15Z" fill="#315887"/>
+    <path d="M36 91c-12 3-19-4-17-15 7-5 17-1 21 7Z" fill="#8e6240"/>
+    <path d="M82 134c7-9 15-11 22-7-1 9-14 13-22 7Z" fill="#38685b"/>
+    <path d="m73 41-4 16m3 19 3 12m-12 34-4 12m2-5-5 11" fill="none" stroke="#e0caa5" stroke-width="1.35"/>
+  </g>
+  <path d="M7 36l11 3m79 30 9-4m-11 9 7-3m-81 27 8 4m50 51 13-9" fill="none" stroke="#67574b" stroke-width=".9" stroke-linecap="round"/>
+</svg>

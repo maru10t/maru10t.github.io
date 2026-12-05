@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 720" preserveAspectRatio="none">
+  <defs>
+    <filter id="rag">
+      <feTurbulence type="fractalNoise" baseFrequency=".016 .047" numOctaves="4" seed="23" result="grain"/>
+      <feDisplacementMap in="SourceGraphic" in2="grain" scale="15"/>
+    </filter>
+  </defs>
+  <rect width="1300" height="720" fill="#2462ab"/>
+  <g filter="url(#rag)">
+    <path d="M-85-46h657C408 64 354 156 286 331 225 486 81 494-83 566Z" fill="#174b95"/>
+    <path d="M609-37c-13 141 136 125 187 206 68 105-132 152-73 275 61 123 359 84 643 17V-37Z" fill="#397dca"/>
+    <path d="M-60 653c246-43 399-207 537-180 155 31 279 212 487 196 163-12 311-89 398-76v150H-60Z" fill="#1a509b"/>
+    <path d="M1154 55c77-29 157-28 198-18l-11 166c-74 18-152-60-187-148ZM647 400c-123 141 43 205 173 162-72-18-123-84-173-162Z" fill="#194d99" opacity=".57"/>
+    <path d="M896 39c81 28 130 10 218-22M1083 474c78-36 140-38 213-31" fill="none" stroke="#5d92d0" stroke-width="17" opacity=".26"/>
+  </g>
+</svg>

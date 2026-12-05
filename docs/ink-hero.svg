@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 610 480">
+  <defs><filter id="paper" x="-8%" y="-8%" width="116%" height="116%"><feTurbulence type="fractalNoise" baseFrequency=".039 .072" numOctaves="3" seed="35" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="5.5"/></filter></defs>
+  <!-- Split the long gesture into pressure-weighted marks, with dry gaps. -->
+  <g filter="url(#paper)" fill="#ddd2b7">
+    <path d="M27 402c41 19 65-6 101-40 20-19 45-43 72-48-24 8-52 34-69 51-39 38-70 59-104 37Z" opacity=".82"/>
+    <path d="M154 344c26-24 54-37 88-33-39-1-59 14-88 33Z" opacity=".66"/>
+    <path d="M278 320c47 11 88 6 128-34 39-39 51-94 93-151-31 49-51 116-89 155-30 33-80 46-132 30Z" opacity=".84"/>
+    <path d="M510 121c17-18 35-34 62-43-24 13-44 29-62 43Z" opacity=".67"/>
+    <path d="m406 286 18-3 38 1 23 17-26-15-37 1Z" opacity=".83"/>
+  </g>
+  <g filter="url(#paper)">
+    <path d="M77 304c30-60 107-46 164-109 31-34 73-72 140-44 51 21 53 57 37 96-22 48-89 70-146 67-86-4-105 52-158 46-35-5-55-23-37-56Z" fill="#d6ceba"/>
+    <path d="M117 334c72-79 138-9 184-92-2 47-27 71-73 76-45 5-68 33-111 16Z" fill="#a9a59c"/>
+    <path d="M262 253c-28-40 28-89 72-56 31 22 18 61-14 71 14-18 8-40-12-43-19-3-35 7-46 28Z" fill="#27262b"/>
+    <path d="M285 226c18-16 41-12 45 5-1 15-15 18-30 15l-12 13c5-14 5-21-3-33Z" fill="#c84536"/>
+    <path d="M418 61c-32 17-52 47-37 72 12 20 44 20 67 6-33 1-44-20-38-44 3-12 8-23 8-34Z" fill="#f3dfad"/>
+    <path d="M472 210c16-24 45-19 54 3-13 23-43 22-54-3Z" fill="#d44e3c"/>
+    <path d="m470 333 42-14-12 30-29 13-29-8Z" fill="#4773a2"/>
+    <path d="m537 139 11-30 5 25 24 9-24 6-9 32-5-30-22-8Z" fill="#e8c477"/>
+  </g>
+  <g filter="url(#paper)">
+    <path d="M174 179c11-19 29-29 47-23 6 3 7 9 3 15-6 11-24 18-46 16 13-3 25-8 30-15 6-9-3-13-12-8-10 4-16 11-22 15Z" fill="#477f71"/>
+  </g>
+  <path d="m463 347 10-13 12-3m-350 58 29-12m15-3 12-4" fill="none" stroke="#d5ccb8" stroke-width="1.1" stroke-linecap="round" opacity=".77"/>
+  <path d="M33 406c21 6 33 4 51-5m303-99 13-11m64-100 7-15m48-69 16-14" fill="none" stroke="#d9c7a1" stroke-width=".72" stroke-linecap="round" opacity=".48"/>
+</svg>
