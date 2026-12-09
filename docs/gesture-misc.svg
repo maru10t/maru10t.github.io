@@ -1,4 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 110">
   <defs><filter id="r" x="-12%" y="-12%" width="124%" height="124%"><feTurbulence type="fractalNoise" baseFrequency=".09" numOctaves="3" seed="28" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.7"/></filter></defs>
-  <g filter="url(#r)"><path d="M11 27c20-28 37-18 53 1 8 10 21 10 47-13-6 26-36 45-54 30-14 11-35 7-46-18Z" fill="#f0d8a6"/><path d="M77 41c28 11 11 37-22 57 13-17 22-28 5-40Z" fill="#75a18b"/><path d="M30 17c10-7 20 4 10 11-7 5-17-3-10-11Z" fill="#b95544"/><path d="m18 35 12 6m47-9 15-6m-7 47 11-13m-33 39-8 7" stroke="#e4cfb1" fill="none"/></g>
+  <g filter="url(#r)">
+    <path d="M6 99c17-14 31-33 39-53 3-4 9-5 12-1 5-3 11-2 14 2 8 19 21 37 41 51-35 4-72 4-106 1Z" fill="#f0d8a6"/>
+    <path d="M71 47c8 19 20 35 38 50-13 1-23 1-33 0 3-17 1-33-5-50Z" fill="#75a18b"/>
+    <path d="M44 45c7-4 21-4 27 0-7 3-20 3-27 0Z" fill="#b95544"/>
+    <path d="M55 47c-2 13-8 22-14 33-3 6-2 11 0 16-6-3-8-10-5-17 6-11 14-19 19-32Z" fill="#b95544"/>
+    <path d="M50 43c-8-6-7-16 1-19-1-8 9-12 14-7 6-5 16-1 15 7 8 0 10 8 4 12 3 5-3 9-9 7-3 2-6 2-9 1-4 0-8 1-11 3-2-1-4-2-5-4Z" fill="#f0d8a6" opacity=".55"/>
+    <path d="M30 14c9-6 19 3 10 10-7 5-16-2-10-10Z" fill="#b95544"/>
+    <path d="M70 41c11-18 22-19 30-4m-52 6c-10-12-20-12-28-2m-6 58 15-5m55 2 12 4" stroke="#e4cfb1" fill="none" stroke-linecap="round"/>
+  </g>
 </svg>
